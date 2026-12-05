@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Lux Lingerie e SexShop | Ribeirão Preto — Envios para todo o Brasil</title>
+<meta name="description" content="Lux Lingerie: lingeries e produtos de sexshop para você se sentir à vontade, explorar seus desejos e celebrar quem você é. Compre online com envio para todo o Brasil.">
+<meta name="theme-color" content="#07060b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config={theme:{extend:{fontFamily:{serif:['"Playfair Display"','serif'],sans:['Inter','sans-serif']},
+colors:{roxo:{200:'#e9d5ff',300:'#d8b4fe',400:'#c084fc',500:'#a855f7',600:'#7c3aed',700:'#6d28d9',800:'#5b21b6',900:'#4c1d95',950:'#2e1065'},
+noir:{DEFAULT:'#07060b',800:'#0e0b15',700:'#14101e',600:'#1c1629',500:'#2a2140'}},
+boxShadow:{soft:'0 12px 40px -12px rgba(124,58,237,.4)'}}}};
+</script>
+<style>
+html{scroll-behavior:smooth}body{font-family:'Inter',sans-serif;background:#07060b}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}.reveal.visible{opacity:1;transform:none}
+.img-fallback{background:linear-gradient(135deg,#2e1065,#6b21a8 60%,#a855f7)}
+.text-grad{background:linear-gradient(90deg,#c084fc,#a855f7,#e9d5ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+@keyframes pulseRing{0%{box-shadow:0 0 0 0 rgba(124,58,237,.55)}70%{box-shadow:0 0 0 18px rgba(124,58,237,0)}100%{box-shadow:0 0 0 0 rgba(124,58,237,0)}}
+.wa-pulse{animation:pulseRing 2.2s infinite}
+.line-clamp-2{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.field{width:100%;border-radius:.75rem;border:1px solid #2a2140;background:#0e0b15;padding:.7rem .9rem;font-size:.9rem;color:#fff;outline:none;transition:border-color .2s,box-shadow .2s}
+.field:focus{border-color:#a855f7;box-shadow:0 0 0 4px rgba(168,85,247,.25)}
+.field option{background:#14101e}
+.eyebrow{font-size:.75rem;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:#c084fc}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;border-radius:9999px;background:#7c3aed;color:#fff;font-weight:600;padding:1rem 2rem;box-shadow:0 12px 40px -12px rgba(124,58,237,.5);transition:.2s}
+.btn:hover{background:#a855f7;transform:translateY(-2px)}
+.btn-ghost{display:inline-flex;align-items:center;justify-content:center;border-radius:9999px;border:1px solid rgba(255,255,255,.4);color:#fff;font-weight:600;padding:1rem 2rem;transition:.2s}
+.btn-ghost:hover{background:#fff;color:#07060b}
+@media(prefers-reduced-motion:reduce){.reveal{transition:none;opacity:1;transform:none}.wa-pulse{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body class="text-white antialiased">
+
+<div id="site">
+<header id="header" class="fixed top-0 inset-x-0 z-40 transition-all duration-300">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between">
+    <a href="#inicio" class="flex items-center gap-2"><span class="font-serif text-2xl sm:text-3xl font-semibold">A Lux<span class="text-roxo-400">.</span></span><span class="hidden sm:inline text-[10px] uppercase tracking-[.22em] text-roxo-300 leading-relaxed text-center">Lingerie<br>SexShop</span></a>
+    <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-white/85" aria-label="Menu principal">
+      <a href="#inicio" class="hover:text-roxo-400 transition">Início</a><a href="#lingerie" class="hover:text-roxo-400 transition">Lingerie</a><a href="#sexshop" class="hover:text-roxo-400 transition">Sexshop</a><a href="#sobre" class="hover:text-roxo-400 transition">Sobre</a><a href="#contato" class="hover:text-roxo-400 transition">Contato</a>
+    </nav>
+    <a href="https://wa.me/5516992453382" target="_blank" rel="noopener" class="hidden md:inline-flex rounded-full bg-roxo-600 hover:bg-roxo-500 text-white font-semibold text-sm px-5 py-2.5 transition">WhatsApp</a>
+    <button id="menuBtn" class="md:hidden p-2" aria-label="Abrir menu" aria-expanded="false"><svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+  <div id="mobileMenu" class="hidden md:hidden bg-noir/95 backdrop-blur border-t border-white/10"><div class="px-5 py-5 flex flex-col gap-4 font-medium">
+    <a href="#inicio" class="mobile-link">Início</a><a href="#lingerie" class="mobile-link">Lingerie</a><a href="#sexshop" class="mobile-link">Sexshop</a><a href="#sobre" class="mobile-link">Sobre</a><a href="#contato" class="mobile-link">Contato</a>
+  </div></div>
+</header>
+
+<main>
+<section id="inicio" class="relative min-h-screen flex items-center overflow-hidden img-fallback">
+  <img src="https://images.pexels.com/photos/14726381/pexels-photo-14726381.jpeg" alt="Mulher confiante em ambiente elegante" class="absolute inset-0 w-full h-full object-cover" onerror="this.style.display='none'">
+  <div class="absolute inset-0 bg-gradient-to-r from-noir via-noir/80 to-roxo-950/40"></div>
+  <div class="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-noir to-transparent"></div>
+  <div class="relative max-w-7xl mx-auto px-5 sm:px-8 pt-32 pb-28 w-full"><div class="max-w-2xl">
+    <span class="eyebrow inline-flex items-center gap-2 mb-6"><span class="w-8 h-px bg-roxo-400"></span> Lux Lingerie</span>
+    <h1 class="font-serif text-4xl sm:text-5xl lg:text-7xl leading-[1.08] font-semibold">Sua intimidade. <span class="italic text-grad">Seu estilo.</span> Seu prazer.</h1>
+    <p class="mt-6 text-lg sm:text-xl text-white/80 leading-relaxed font-light">Lingeries e produtos de sexshop para você se sentir à vontade, explorar seus desejos e celebrar quem você é.</p>
+    <p class="mt-3 text-roxo-300 font-medium">De Ribeirão Preto para todo o Brasil — compre direto aqui no site.</p>
+    <div class="mt-10 flex flex-col sm:flex-row gap-4"><a href="#lingerie" class="btn">Ver produtos</a><a href="https://wa.me/5516992453382" target="_blank" rel="noopener" class="btn-ghost">Falar pelo WhatsApp</a></div>
+    <ul class="mt-10 flex flex-wrap gap-x-6 gap-y-2 text-sm text-white/60"><li>✓ Embalagem discreta</li><li>✓ Pix ou cartão</li><li>✓ Envio para todo o Brasil</li></ul>
+  </div></div>
+</section>
+
+<section id="lingerie" class="py-24 sm:py-32 bg-noir">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8 grid lg:grid-cols-2 gap-14 lg:gap-20 items-center">
+    <div class="reveal relative order-2 lg:order-1">
+      <div class="absolute -top-6 -left-6 w-full h-full rounded-[2rem] border border-roxo-500/50"></div>
+      <div class="relative rounded-[2rem] overflow-hidden shadow-soft aspect-[4/5] img-fallback"><img src="https://images.pexels.com/photos/33334477/pexels-photo-33334477.jpeg" alt="Moda feminina elegante" loading="lazy" class="w-full h-full object-cover" onerror="this.style.display='none'"></div>
+      <div class="hidden sm:block absolute -bottom-8 -right-4 w-40 h-48 rounded-2xl overflow-hidden shadow-soft border-4 border-noir img-fallback"><img src="https://images.pexels.com/photos/33292159/pexels-photo-33292159.jpeg" alt="Detalhe de moda feminina" loading="lazy" class="w-full h-full object-cover" onerror="this.style.display='none'"></div>
+    </div>
+    <div class="reveal order-1 lg:order-2">
+      <span class="eyebrow">Lingerie</span>
+      <h2 class="font-serif text-4xl sm:text-5xl mt-4 leading-tight">Vista-se para <span class="italic text-grad">você</span></h2>
+      <p class="mt-6 text-lg text-white/70 leading-relaxed">Da delicadeza à ousadia, encontre lingeries para acompanhar seus momentos e expressar seu estilo.</p>
+      <a href="#vitrine-lingerie" class="btn mt-9">Ver vitrine de lingeries</a>
+    </div>
+  </div>
+  <div id="vitrine-lingerie" class="max-w-7xl mx-auto px-5 sm:px-8 mt-24 scroll-mt-24">
+    <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-10"><div><span class="eyebrow">Vitrine</span><h3 class="font-serif text-3xl sm:text-4xl mt-2">Todas as nossas lingeries</h3></div><p id="count-lingerie" class="text-sm text-white/50"></p></div>
+    <div id="grid-lingerie" class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6"></div>
+  </div>
+</section>
+
+<section id="sexshop" class="relative py-24 sm:py-32 bg-noir-800 overflow-hidden">
+  <div class="absolute -top-32 -right-32 w-96 h-96 rounded-full bg-roxo-700/25 blur-3xl"></div>
+  <div class="relative max-w-7xl mx-auto px-5 sm:px-8 grid lg:grid-cols-2 gap-14 lg:gap-20 items-center">
+    <div class="reveal">
+      <span class="eyebrow">Sexshop</span>
+      <h2 class="font-serif text-4xl sm:text-5xl mt-4 leading-tight">Prazer também é <span class="italic text-grad">autocuidado</span></h2>
+      <p class="mt-6 text-lg text-white/70 leading-relaxed font-light">Conheça produtos para explorar novas sensações, descobrir suas preferências e viver sua intimidade do seu jeito.</p>
+      <a href="#vitrine-sexshop" class="btn mt-9">Ver vitrine de sexshop</a>
+      <p class="mt-6 text-sm italic text-white/55 flex items-center gap-2"><span class="inline-flex items-center justify-center w-7 h-7 rounded-full border border-roxo-400 text-roxo-400 text-[10px] font-bold not-italic">18+</span>Produtos de sexshop destinados a maiores de 18 anos.</p>
+    </div>
+    <div class="reveal grid grid-cols-2 gap-4 sm:gap-6">
+      <div class="rounded-3xl overflow-hidden aspect-[3/4] shadow-soft mt-10 img-fallback"><img src="https://images.pexels.com/photos/6755543/pexels-photo-6755543.jpeg" alt="Fragrância e bem-estar" loading="lazy" class="w-full h-full object-cover" onerror="this.style.display='none'"></div>
+      <div class="rounded-3xl overflow-hidden aspect-[3/4] shadow-soft img-fallback"><img src="https://images.pexels.com/photos/6764424/pexels-photo-6764424.jpeg" alt="Cosméticos e autocuidado" loading="lazy" class="w-full h-full object-cover" onerror="this.style.display='none'"></div>
+    </div>
+  </div>
+  <div id="vitrine-sexshop" class="relative max-w-7xl mx-auto px-5 sm:px-8 mt-24 scroll-mt-24">
+    <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-10"><div><span class="eyebrow">Vitrine</span><h3 class="font-serif text-3xl sm:text-4xl mt-2">Todos os nossos produtos de sexshop</h3></div><p id="count-sexshop" class="text-sm text-white/50"></p></div>
+    <div id="grid-sexshop" class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6"></div>
+  </div>
+</section>
+
+<section id="sobre" class="py-24 sm:py-32 bg-noir">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8 grid lg:grid-cols-2 gap-14 lg:gap-20 items-center">
+    <div class="reveal">
+      <span class="eyebrow">Sobre a Lux Lingerie</span>
+      <h2 class="font-serif text-4xl sm:text-5xl mt-4 leading-tight">Liberdade para ser você</h2>
+      <p class="mt-6 text-lg text-white/70 leading-relaxed">A Lux Lingerie nasceu para valorizar a intimidade sem regras e sem julgamentos. Acreditamos que se sentir bem com o próprio corpo e descobrir o que traz prazer são experiências únicas.</p>
+      <p class="mt-5 text-lg text-roxo-300 font-medium">Estamos em Ribeirão Preto e enviamos para todo o Brasil.</p>
+    </div>
+    <div class="reveal rounded-[2rem] overflow-hidden shadow-soft aspect-[5/4] img-fallback"><img src="https://images.pexels.com/photos/37044543/pexels-photo-37044543.jpeg" alt="Mulher feliz e à vontade" loading="lazy" class="w-full h-full object-cover" onerror="this.style.display='none'"></div>
+  </div>
+</section>
+
+<section class="py-24 sm:py-32 bg-noir-800">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8">
+    <div class="reveal text-center max-w-2xl mx-auto"><span class="eyebrow">Diferenciais</span><h2 class="font-serif text-4xl sm:text-5xl mt-4">Por que escolher a Lux?</h2></div>
+    <div id="dif" class="mt-16 grid md:grid-cols-3 gap-6 lg:gap-8"></div>
+  </div>
+</section>
+
+<section id="contato" class="py-24 sm:py-32 bg-noir">
+  <div class="max-w-5xl mx-auto px-5 sm:px-8"><div class="reveal relative rounded-[2rem] bg-gradient-to-br from-roxo-900 via-roxo-950 to-noir border border-roxo-700/40 p-8 sm:p-14 shadow-soft overflow-hidden">
+    <div class="relative grid md:grid-cols-5 gap-10 items-center">
+      <div class="md:col-span-3"><span class="eyebrow">Contato</span><h2 class="font-serif text-4xl sm:text-5xl mt-4 leading-tight">Ficou com alguma dúvida?</h2>
+        <p class="mt-5 text-white/75 text-lg font-light leading-relaxed">Quer saber mais sobre os produtos ou sobre o seu pedido? Fale com a Lux Lingerie pelo WhatsApp.</p>
+        <a href="https://wa.me/5516992453382" target="_blank" rel="noopener" class="btn mt-8">Conversar no WhatsApp</a></div>
+      <ul class="md:col-span-2 space-y-4 text-white/90"><li>☎ (16) 99245-3382</li><li>⌖ Ribeirão Preto — SP</li><li>✈ Envios para todo o Brasil</li></ul>
+    </div></div></div>
+</section>
+
+<section class="relative py-28 sm:py-36 overflow-hidden img-fallback">
+  <img src="https://images.pexels.com/photos/17750015/pexels-photo-17750015.jpeg" alt="" loading="lazy" class="absolute inset-0 w-full h-full object-cover" onerror="this.style.display='none'">
+  <div class="absolute inset-0 bg-gradient-to-t from-black via-black/70 to-black/20"></div>
+  <div class="reveal relative max-w-3xl mx-auto px-5 sm:px-8 text-center">
+    <h2 class="font-serif text-4xl sm:text-6xl leading-tight">Descubra o que faz você se <span class="italic text-grad">sentir bem</span></h2>
+    <p class="mt-6 text-lg sm:text-xl text-white/80 font-light leading-relaxed">Explore a Lux Lingerie e encontre produtos para celebrar sua intimidade do seu jeito.</p>
+    <a href="#lingerie" class="btn mt-10">Ver produtos</a>
+  </div>
+</section>
+</main>
+
+<footer class="bg-black text-white/70">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8 py-14 grid md:grid-cols-3 gap-10">
+    <div><p class="font-serif text-3xl text-white font-semibold">A Lux Lingerie</p><p class="mt-3 text-roxo-300 text-sm">Sua intimidade. Seu estilo. Seu prazer.</p></div>
+    <nav class="flex flex-wrap md:justify-center gap-x-6 gap-y-3 text-sm font-medium" aria-label="Rodapé"><a href="#lingerie" class="hover:text-roxo-400">Lingerie</a><a href="#sexshop" class="hover:text-roxo-400">Sexshop</a><a href="#sobre" class="hover:text-roxo-400">Sobre</a><a href="#contato" class="hover:text-roxo-400">Contato</a></nav>
+    <div class="text-sm space-y-2 md:text-right"><p>WhatsApp: <a href="https://wa.me/5516992453382" target="_blank" rel="noopener" class="text-white hover:text-roxo-400">(16) 99245-3382</a></p><p>Ribeirão Preto — SP | Envios para todo o Brasil</p></div>
+  </div>
+  <div class="border-t border-white/10 py-6 text-center text-xs text-white/50 px-5">© <span id="year"></span> A Lux Lingerie. Todos os direitos reservados. Produtos de sexshop destinados a maiores de 18 anos. <span class="mx-2">•</span><a href="#admin" class="text-roxo-400 hover:text-roxo-300 font-semibold">Área administrativa</a></div>
+</footer>
+
+<a href="https://wa.me/5516992453382" target="_blank" rel="noopener" aria-label="Falar pelo WhatsApp" class="wa-pulse fixed bottom-5 right-5 sm:bottom-8 sm:right-8 z-40 w-16 h-16 rounded-full bg-roxo-600 hover:bg-roxo-500 text-white flex items-center justify-center shadow-2xl transition hover:scale-110">
+  <svg class="w-8 h-8" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11.9 11.9 0 0 0 12 0C5.4 0 .1 5.3.1 11.9c0 2.1.5 4.1 1.6 5.9L0 24l6.4-1.7a11.9 11.9 0 0 0 5.6 1.4h.1c6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.5-8.3zM12 21.7c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.8 1 1-3.7-.2-.4a9.800 9.800 0 0 1-1.500-5.200c0-5.400 4.400-9.800 9.900-9.800 2.600 0 5.100 1 6.900 2.900a9.700 9.700 0 0 1 2.900 6.900c0 5.400-4.400 9.900-9.800 9.900zm5.400-7.400c-.3-.1-1.800-.9-2-1-.3-.1-.5-.1-.7.1-.2.300-.8 1-.9 1.200-.2.200-.3.200-.6.100-.3-.1-1.200-.4-2.300-1.400-.9-.8-1.400-1.700-1.600-2-.2-.3 0-.5.100-.6l.4-.5c.1-.2.200-.3.300-.5.1-.2 0-.4 0-.5l-.9-2.200c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.100-.8.400-.3.300-1 1-1 2.400s1 2.800 1.200 3c.1.200 2 3.100 4.900 4.300.7.300 1.200.5 1.600.6.700.2 1.300.2 1.800.1.500-.1 1.800-.7 2-1.400.3-.7.300-1.300.2-1.400-.1-.1-.3-.2-.6-.3z"/></svg>
+</a>
+</div>
+
+<!-- ============ PAINEL ADMINISTRATIVO ============ -->
+<div id="admin" class="hidden min-h-screen bg-noir">
+  <section id="adminLogin" class="min-h-screen flex items-center justify-center px-5 py-12 bg-gradient-to-br from-noir via-roxo-950 to-noir">
+    <div class="w-full max-w-md rounded-3xl border border-noir-500 bg-noir-700 p-8 sm:p-10">
+      <div class="text-center"><p class="font-serif text-4xl font-semibold">Lux<span class="text-roxo-400">.</span></p><p class="text-[11px] uppercase tracking-[.35em] text-roxo-400 mt-1">Área administrativa</p></div>
+      <form id="loginForm" class="mt-8 space-y-5" autocomplete="off">
+        <div><label for="loginEmail" class="block text-sm text-white/70 mb-1.5">E-mail</label><input id="loginEmail" type="email" required class="field"></div>
+        <div><label for="loginPass" class="block text-sm text-white/70 mb-1.5">Senha</label><input id="loginPass" type="password" required class="field"></div>
+        <p id="loginError" class="hidden text-sm text-roxo-200 bg-roxo-950 border border-roxo-700 rounded-xl px-4 py-3">E-mail ou senha incorretos.</p>
+        <button type="submit" class="btn w-full">Entrar</button>
+      </form>
+      <a href="#inicio" class="block text-center text-sm text-white/50 hover:text-roxo-300 mt-6">← Voltar ao site</a>
+    </div>
+  </section>
+  <section id="adminPanel" class="hidden">
+    <header class="bg-black border-b border-noir-500 sticky top-0 z-30"><div class="max-w-7xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between">
+      <span class="font-serif text-2xl font-semibold">Lux<span class="text-roxo-400">.</span> <span class="hidden sm:inline text-[11px] uppercase tracking-[.3em] text-roxo-300 font-sans">Painel administrativo</span></span>
+      <div class="flex gap-2 text-sm"><a href="#inicio" class="rounded-full border border-white/30 hover:bg-white hover:text-noir px-4 py-2 transition">Ver site</a><button id="logoutBtn" class="rounded-full bg-roxo-600 hover:bg-roxo-500 font-semibold px-4 py-2 transition">Sair</button></div>
+    </div></header>
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 py-10 grid lg:grid-cols-5 gap-8">
+      <div class="lg:col-span-2"><div class="rounded-3xl border border-noir-500 bg-noir-700 p-6 sm:p-8 lg:sticky lg:top-24">
+        <h2 id="formTitle" class="font-serif text-2xl">Adicionar produto</h2>
+        <form id="productForm" class="mt-6 space-y-4">
+          <input type="hidden" id="pId">
+          <div><label class="block text-sm text-white/70 mb-1.5" for="pName">Nome do produto</label><input id="pName" required maxlength="80" class="field"></div>
+          <div class="grid grid-cols-2 gap-4">
+            <div><label class="block text-sm text-white/70 mb-1.5" for="pCat">Categoria</label><select id="pCat" class="field"><option value="lingerie">Lingerie</option><option value="sexshop">Sexshop</option></select></div>
+            <div><label class="block text-sm text-white/70 mb-1.5" for="pPrice">Preço (R$)</label><input id="pPrice" type="number" min="1" step="0.01" required class="field"></div>
+          </div>
+          <div><label class="block text-sm text-white/70 mb-1.5" for="pDesc">Descrição</label><textarea id="pDesc" rows="3" maxlength="220" class="field"></textarea></div>
+          <div><label class="block text-sm text-white/70 mb-1.5" for="pImg">URL da imagem</label><input id="pImg" type="url" class="field" placeholder="https://...">
+            <p class="text-xs text-white/45 mt-2 mb-1.5">ou envie uma foto:</p>
+            <input id="pFile" type="file" accept="image/jpeg,image/png,image/webp" class="block w-full text-sm text-white/60 file:mr-3 file:rounded-full file:border-0 file:bg-roxo-600 file:text-white file:px-4 file:py-2 file:cursor-pointer">
+            <div id="imgPreview" class="hidden mt-3 w-28 h-36 rounded-xl overflow-hidden img-fallback"><img alt="Pré-visualização" class="w-full h-full object-cover"></div></div>
+          <label class="flex items-center gap-3 text-sm font-medium cursor-pointer"><input id="pAvail" type="checkbox" checked class="w-5 h-5 accent-[#a855f7]">Disponível para compra</label>
+          <p id="formMsg" class="hidden"></p>
+          <div class="flex gap-3 pt-2"><button type="submit" class="btn flex-1 !py-3">Salvar produto</button><button type="button" id="cancelEdit" class="hidden rounded-full border border-noir-500 px-5 py-3 font-semibold">Cancelar</button></div>
+        </form>
+      </div></div>
+      <div class="lg:col-span-3 space-y-8">
+        <div class="rounded-3xl border border-noir-500 bg-noir-700 overflow-hidden">
+          <div class="flex flex-wrap items-center justify-between gap-3 p-5 sm:p-6 border-b border-noir-500"><h2 class="font-serif text-2xl">Produtos (<span id="statTotal">0</span>)</h2>
+            <select id="filterCat" class="field !w-auto !py-2"><option value="all">Todas as categorias</option><option value="lingerie">Lingerie</option><option value="sexshop">Sexshop</option></select></div>
+          <ul id="adminList" class="divide-y divide-noir-500"></ul>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-6">
+          <div class="rounded-3xl border border-noir-500 bg-noir-700 p-6"><h3 class="font-serif text-xl">Alterar acesso</h3>
+            <form id="credForm" class="mt-4 space-y-3"><input id="newEmail" type="email" required class="field" placeholder="Novo e-mail"><input id="newPass" type="password" required minlength="6" class="field" placeholder="Nova senha (mín. 6)"><button class="btn w-full !py-2.5 text-sm">Atualizar login</button><p id="credMsg" class="hidden text-sm"></p></form></div>
+          <div class="rounded-3xl border border-noir-500 bg-noir-700 p-6"><h3 class="font-serif text-xl">Restaurar vitrine</h3><p class="text-sm text-white/55 mt-3">Volta aos produtos de exemplo. Seus produtos serão apagados.</p>
+            <button id="resetBtn" class="mt-4 w-full rounded-full border border-roxo-600 text-roxo-300 hover:bg-roxo-950 font-semibold py-2.5 text-sm transition">Restaurar exemplos</button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<script>
+(function(){
+'use strict';
+window.LUX_PREFIX='lux';
+var WA='5516992453382',KP='lux_products',KC='lux_creds',KS='lux_session';
+var DEF={email:'administrador@gmail.com',pass:'administrador123'};
+var U=function(id,w){return 'https://images.unsplash.com/'+id+'?auto=format&fit=crop&w='+(w||800)+'&q=80'};
+var SEED=[
+{id:'l1',cat:'lingerie',name:'Conjunto Renda Bordô',price:129.9,desc:'Sutiã e calcinha em renda delicada com acabamento acetinado.',img:U('photo-1515886657613-9f3515b0c78f'),avail:true},
+{id:'l2',cat:'lingerie',name:'Body Elegance Preto',price:149.9,desc:'Body com transparência e decote sofisticado.',img:U('photo-1469334031218-e382a71b716b'),avail:true},
+{id:'l3',cat:'lingerie',name:'Camisola de Cetim Champagne',price:119.9,desc:'Camisola fluida em cetim, toque suave e caimento perfeito.',img:U('photo-1490481651871-ab68de25d43d'),avail:true},
+{id:'l4',cat:'lingerie',name:'Conjunto Romance Rosé',price:99.9,desc:'Conjunto leve com laços e detalhes em renda floral.',img:U('photo-1522337360788-8b13dee7a37e'),avail:true},
+{id:'l5',cat:'lingerie',name:'Robe de Seda Vinho',price:169.9,desc:'Robe longo para momentos de charme e conforto.',img:U('photo-1512496015851-a90fb38ba796'),avail:true},
+{id:'l6',cat:'lingerie',name:'Cinta Liga Dourada',price:79.9,desc:'Acessório ousado com ajuste regulável e fecho metálico.',img:U('photo-1469334031218-e382a71b716b',801),avail:false},
+{id:'s1',cat:'sexshop',name:'Óleo para Massagem Sensual',price:49.9,desc:'Óleo aromático com toque aveludado, ideal para massagens a dois.',img:U('photo-1541643600914-78b084683601'),avail:true},
+{id:'s2',cat:'sexshop',name:'Gel Aromatizado Comestível',price:29.9,desc:'Sabores variados, sensação agradável e fácil de usar.',img:U('photo-1596462502278-27bfdc403348'),avail:true},
+{id:'s3',cat:'sexshop',name:'Vela Aromática para Massagem',price:59.9,desc:'Cera que derrete em óleo morno e perfuma o ambiente.',img:U('photo-1541643600914-78b084683601',801),avail:true},
+{id:'s4',cat:'sexshop',name:'Venda de Cetim',price:34.9,desc:'Acessório macio para despertar novas sensações.',img:U('photo-1596462502278-27bfdc403348',801),avail:true},
+{id:'s5',cat:'sexshop',name:'Kit Jogos para Casais',price:69.9,desc:'Cartas e desafios para tornar a noite mais divertida.',img:U('photo-1541643600914-78b084683601',802),avail:true},
+{id:'s6',cat:'sexshop',name:'Perfume Íntimo Sedução',price:54.9,desc:'Fragrância suave e envolvente para usar no corpo.',img:U('photo-1596462502278-27bfdc403348',802),avail:false}];
+var $=function(i){return document.getElementById(i)};
+var brl=function(n){return Number(n).toLocaleString('pt-BR',{style:'currency',currency:'BRL'})};
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function safeUrl(u){return /^(https?:\/\/|data:image\/(jpeg|png|webp);base64,)/i.test(u||'')?u:''}
+function load(k,f){try{var v=localStorage.getItem(k);return v?JSON.parse(v):f}catch(e){return f}}
+function save(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){return false}}
+function products(){var p=load(KP,null);if(!Array.isArray(p)){p=SEED.slice();save(KP,p)}return p}
+
+/* Diferenciais */
+[['Lingerie e sexshop em um só lugar','Encontre produtos para diferentes momentos e descubra o que combina com você.','M21 8.5c0 5-9 11.5-9 11.5S3 13.5 3 8.5a4.8 4.8 0 0 1 9-2.3 4.8 4.8 0 0 1 9 2.3z'],
+ ['Compra segura e discreta','Pague por Pix ou cartão e receba em embalagem sem identificação do conteúdo.','M5 11V8a7 7 0 0 1 14 0v3M5 11h14v9H5z'],
+ ['De Ribeirão Preto para todo o Brasil','Escolha seus produtos online e receba onde estiver.','M3 7h11v9H3zM14 10h4l3 3v3h-7z']].forEach(function(d){
+  var a=el('article','reveal group rounded-3xl border border-noir-500 bg-noir-700 p-8 hover:-translate-y-1.5 hover:border-roxo-500/60 transition duration-300');
+  a.innerHTML='<div class="w-14 h-14 rounded-2xl bg-roxo-900 text-roxo-300 flex items-center justify-center mb-6 group-hover:bg-roxo-600 group-hover:text-white transition"><svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="'+d[2]+'"/></svg></div>';
+  a.appendChild(el('h3','font-serif text-2xl leading-snug',d[0]));a.appendChild(el('p','mt-4 text-white/65 leading-relaxed',d[1]));$('dif').appendChild(a)});
+
+/* Vitrine */
+function waLink(p){return 'https://wa.me/'+WA+'?text='+encodeURIComponent('Olá! Tenho interesse neste produto da Lux Lingerie: '+p.name+' ('+brl(p.price)+'). Ainda está disponível?')}
+function card(p){
+  var c=el('article','group rounded-2xl sm:rounded-3xl overflow-hidden flex flex-col transition duration-300 hover:-translate-y-1.5 bg-noir-700 border border-noir-500 hover:border-roxo-500/60 hover:shadow-soft');
+  var w=el('div','relative aspect-[3/4] overflow-hidden img-fallback'),u=safeUrl(p.img);
+  if(u){var im=new Image();im.alt=p.name;im.loading='lazy';im.className='w-full h-full object-cover transition duration-500 group-hover:scale-105'+(p.avail?'':' grayscale opacity-60');im.onerror=function(){im.style.display='none'};im.src=u;w.appendChild(im)}
+  if(!p.avail)w.appendChild(el('span','absolute top-3 left-3 bg-black/80 text-white text-[11px] font-semibold uppercase tracking-wider px-3 py-1 rounded-full','Esgotado'));
+  c.appendChild(w);
+  var b=el('div','p-4 sm:p-5 flex flex-col flex-1');
+  b.appendChild(el('h4','font-serif text-lg sm:text-xl leading-snug',p.name));
+  if(p.desc)b.appendChild(el('p','mt-2 text-sm leading-relaxed line-clamp-2 text-white/55',p.desc));
+  b.appendChild(el('p','mt-3 text-xl font-semibold text-roxo-300',brl(p.price)));b.appendChild(el('div','flex-1'));
+  var cls='mt-4 inline-flex items-center justify-center gap-2 rounded-full text-sm font-semibold py-3 transition ';
+  if(p.avail){var a=el('a',cls+'bg-roxo-600 hover:bg-roxo-500 text-white','Comprar pelo WhatsApp');a.href=waLink(p);a.target='_blank';a.rel='noopener';b.appendChild(a)}
+  else b.appendChild(el('span',cls+'cursor-not-allowed bg-white/10 text-white/40','Indisponível'));
+  c.appendChild(b);return c}
+function showcase(){var all=products();['lingerie','sexshop'].forEach(function(cat){var g=$('grid-'+cat),it=all.filter(function(p){return p.cat===cat});g.innerHTML='';
+  if(!it.length)g.appendChild(el('p','col-span-full text-center py-12 text-white/55','Novidades chegando em breve.'));
+  it.forEach(function(p){g.appendChild(card(p))});$('count-'+cat).textContent=it.length+(it.length===1?' item':' itens')})}
+
+/* Admin */
+function logged(){return sessionStorage.getItem(KS)==='1'}
+function msg(n,t,ok){n.textContent=t;n.className='text-sm rounded-xl px-4 py-3 border '+(ok?'bg-green-950/50 text-green-300 border-green-700':'bg-roxo-950 text-roxo-200 border-roxo-700');clearTimeout(n._t);n._t=setTimeout(function(){n.className='hidden'},3500)}
+function preview(s){var b=$('imgPreview'),i=b.querySelector('img'),u=safeUrl(s);if(u){i.src=u;b.classList.remove('hidden')}else{i.removeAttribute('src');b.classList.add('hidden')}}
+function resetForm(){$('productForm').reset();$('pId').value='';$('pImg')._d='';$('pAvail').checked=true;$('formTitle').textContent='Adicionar produto';$('cancelEdit').classList.add('hidden');preview('')}
+function edit(p){$('pId').value=p.id;$('pName').value=p.name;$('pCat').value=p.cat;$('pPrice').value=p.price;$('pDesc').value=p.desc||'';var d=(p.img||'').indexOf('data:')===0;$('pImg').value=d?'':(p.img||'');$('pImg')._d=d?p.img:'';$('pAvail').checked=!!p.avail;$('formTitle').textContent='Editar produto';$('cancelEdit').classList.remove('hidden');preview(p.img);window.scrollTo({top:0,behavior:'smooth'})}
+function renderAdmin(){var all=products();$('statTotal').textContent=all.length;var f=$('filterCat').value,ul=$('adminList');ul.innerHTML='';
+  var it=all.filter(function(p){return f==='all'||p.cat===f});if(!it.length)ul.appendChild(el('li','p-8 text-center text-white/45','Nenhum produto.'));
+  it.forEach(function(p){var li=el('li','p-4 sm:p-5 flex items-center gap-4'),th=el('div','w-16 h-20 shrink-0 rounded-xl overflow-hidden img-fallback'),u=safeUrl(p.img);
+    if(u){var im=new Image();im.alt='';im.className='w-full h-full object-cover';im.onerror=function(){im.style.display='none'};im.src=u;th.appendChild(im)}
+    var info=el('div','flex-1 min-w-0');info.appendChild(el('p','font-semibold truncate',p.name));info.appendChild(el('p','text-sm text-white/55 mt-0.5',(p.cat==='lingerie'?'Lingerie':'Sexshop')+' • '+brl(p.price)+' • '+(p.avail?'Disponível':'Esgotado')));
+    var ac=el('div','flex flex-col sm:flex-row gap-2 shrink-0');
+    var t=el('button','text-xs font-semibold rounded-full border border-noir-500 hover:bg-noir-600 px-3 py-1.5',p.avail?'Marcar esgotado':'Marcar disponível');t.onclick=function(){p.avail=!p.avail;save(KP,all);renderAdmin();showcase()};
+    var e=el('button','text-xs font-semibold rounded-full bg-roxo-600 hover:bg-roxo-500 px-3 py-1.5','Editar');e.onclick=function(){edit(p)};
+    var d=el('button','text-xs font-semibold rounded-full bg-noir-500 hover:bg-roxo-900 px-3 py-1.5','Excluir');d.onclick=function(){if(confirm('Excluir "'+p.name+'"?')){save(KP,all.filter(function(x){return x.id!==p.id}));renderAdmin();showcase()}};
+    ac.appendChild(t);ac.appendChild(e);ac.appendChild(d);li.appendChild(th);li.appendChild(info);li.appendChild(ac);ul.appendChild(li)})}
+$('pFile').addEventListener('change',function(){var f=this.files[0];if(!f)return;if(!/^image\/(jpeg|png|webp)$/.test(f.type)||f.size>8*1048576){alert('Use JPG, PNG ou WebP de até 8 MB.');return}
+  var r=new FileReader();r.onload=function(ev){var im=new Image();im.onload=function(){var k=Math.min(1,800/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);var d=c.toDataURL('image/jpeg',.8);$('pImg')._d=d;$('pImg').value='';preview(d)};im.src=ev.target.result};r.readAsDataURL(f)});
+$('pImg').addEventListener('input',function(){this._d='';preview(this.value)});
+$('productForm').addEventListener('submit',function(e){e.preventDefault();var all=products(),id=$('pId').value,price=parseFloat($('pPrice').value);
+  if(isNaN(price)||price<1)return msg($('formMsg'),'Informe um preço válido (mínimo R$ 1,00).',false);
+  var d={id:id||'p'+Date.now(),cat:$('pCat').value,name:$('pName').value.trim(),price:price,desc:$('pDesc').value.trim(),img:$('pImg')._d||$('pImg').value.trim(),avail:$('pAvail').checked};
+  if(id)all=all.map(function(x){return x.id===id?d:x});else all.unshift(d);
+  if(!save(KP,all))return msg($('formMsg'),'Não foi possível salvar (imagem grande demais). Use uma URL.',false);
+  msg($('formMsg'),id?'Produto atualizado!':'Produto adicionado!',true);resetForm();renderAdmin();showcase()});
+$('cancelEdit').addEventListener('click',resetForm);$('filterCat').addEventListener('change',renderAdmin);
+$('resetBtn').addEventListener('click',function(){if(confirm('Restaurar os produtos de exemplo?')){save(KP,SEED.slice());resetForm();renderAdmin();showcase()}});
+$('credForm').addEventListener('submit',function(e){e.preventDefault();save(KC,{email:$('newEmail').value.trim().toLowerCase(),pass:$('newPass').value});var m=$('credMsg');m.textContent='Login atualizado!';m.className='text-sm text-green-300';this.reset();setTimeout(function(){m.className='hidden'},3500)});
+$('loginForm').addEventListener('submit',function(e){e.preventDefault();var c=load(KC,DEF);
+  if($('loginEmail').value.trim().toLowerCase()===c.email.toLowerCase()&&$('loginPass').value===c.pass){sessionStorage.setItem(KS,'1');$('loginError').classList.add('hidden');this.reset();route()}else $('loginError').classList.remove('hidden')});
+$('logoutBtn').addEventListener('click',function(){sessionStorage.removeItem(KS);route()});
+function route(){var a=location.hash==='#admin';$('site').classList.toggle('hidden',a);$('admin').classList.toggle('hidden',!a);
+  if(a){var l=logged();$('adminLogin').classList.toggle('hidden',l);$('adminPanel').classList.toggle('hidden',!l);if(l)renderAdmin();window.scrollTo(0,0)}}
+window.addEventListener('hashchange',route);
+
+/* Site: header, menu, animações */
+$('year').textContent=new Date().getFullYear();
+var hd=$('header');function sc(){['bg-noir/95','backdrop-blur','shadow-lg'].forEach(function(c){hd.classList.toggle(c,window.scrollY>40)})}
+window.addEventListener('scroll',sc,{passive:true});sc();
+var mb=$('menuBtn'),mm=$('mobileMenu');mb.addEventListener('click',function(){var o=mm.classList.toggle('hidden')===false;mb.setAttribute('aria-expanded',o)});
+document.querySelectorAll('.mobile-link').forEach(function(l){l.addEventListener('click',function(){mm.classList.add('hidden');mb.setAttribute('aria-expanded','false')})});
+var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('visible');io.unobserve(en.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(e){io.observe(e)});
+showcase();route();
+})();
+</script>
+
+<script id="lux-checkout">
+(function () {
+  'use strict';
+  var API_URL = '/api/criar-link-pagamento';
+  var KEY = 'lux_cart_v1';
+  var brl = function (n) { return Number(n).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' }); };
+  var cart = {};
+  var els = {};
+
+  function products() {
+    try { return JSON.parse(localStorage.getItem(window.LUX_PREFIX + '_products') || '[]') || []; } catch (e) { return []; }
+  }
+  function loadCart() {
+    try { var c = JSON.parse(localStorage.getItem(KEY) || '{}'); return c && typeof c === 'object' ? c : {}; } catch (e) { return {}; }
+  }
+  function saveCart() { try { localStorage.setItem(KEY, JSON.stringify(cart)); } catch (e) {} render(); }
+  function lines() {
+    var list = products();
+    return Object.keys(cart).map(function (id) {
+      var p = list.filter(function (x) { return x.id === id; })[0];
+      return p && p.avail && cart[id] > 0 ? { p: p, q: cart[id] } : null;
+    }).filter(Boolean);
+  }
+
+  /* ---------- UI ---------- */
+  function openCart() { els.ov.classList.remove('hidden'); els.dr.classList.remove('translate-x-full'); els.dr.setAttribute('aria-hidden', 'false'); }
+  function closeCart() { els.ov.classList.add('hidden'); els.dr.classList.add('translate-x-full'); els.dr.setAttribute('aria-hidden', 'true'); }
+  function setErr(msg) { els.err.textContent = msg || ''; els.err.classList.toggle('hidden', !msg); }
+
+  function render() {
+    var ls = lines();
+    var n = ls.reduce(function (s, l) { return s + l.q; }, 0);
+    var total = ls.reduce(function (s, l) { return s + l.p.price * l.q; }, 0);
+    els.count.textContent = n;
+    els.count.style.display = n ? 'flex' : 'none';
+    els.total.textContent = brl(total);
+    els.pay.disabled = !ls.length;
+    els.pay.classList.toggle('opacity-50', !ls.length);
+    els.list.innerHTML = '';
+    if (!ls.length) {
+      var empty = document.createElement('p');
+      empty.className = 'py-16 text-center text-white/50';
+      empty.textContent = 'Sua sacola está vazia.';
+      els.list.appendChild(empty);
+      return;
+    }
+    ls.forEach(function (l) {
+      var row = document.createElement('div');
+      row.className = 'flex items-center gap-3 py-4 border-b border-white/10';
+      var th = document.createElement('div');
+      th.className = 'w-14 h-[72px] shrink-0 rounded-xl overflow-hidden img-fallback';
+      if (/^(https?:\/\/|data:image\/)/i.test(l.p.img || '')) {
+        var im = new Image(); im.alt = ''; im.src = l.p.img; im.className = 'w-full h-full object-cover';
+        im.onerror = function () { im.style.display = 'none'; };
+        th.appendChild(im);
+      }
+      var info = document.createElement('div');
+      info.className = 'flex-1 min-w-0';
+      var nm = document.createElement('p'); nm.className = 'font-medium leading-snug text-sm'; nm.textContent = l.p.name;
+      var pr = document.createElement('p'); pr.className = 'text-sm text-[#c4b5fd] mt-0.5'; pr.textContent = brl(l.p.price);
+      var ctl = document.createElement('div'); ctl.className = 'mt-2 flex items-center gap-3';
+      var box = document.createElement('div'); box.className = 'inline-flex items-center rounded-full border border-white/20';
+      function btn(label, aria, fn) {
+        var b = document.createElement('button'); b.type = 'button'; b.textContent = label; b.setAttribute('aria-label', aria);
+        b.className = 'w-8 h-8 hover:text-[#c4b5fd]'; b.onclick = fn; return b;
+      }
+      var q = document.createElement('span'); q.className = 'w-6 text-center text-sm'; q.textContent = l.q;
+      box.appendChild(btn('−', 'Diminuir', function () { setQty(l.p.id, l.q - 1); }));
+      box.appendChild(q);
+      box.appendChild(btn('+', 'Aumentar', function () { setQty(l.p.id, l.q + 1); }));
+      var rm = document.createElement('button'); rm.type = 'button'; rm.textContent = 'remover';
+      rm.className = 'text-xs text-white/45 hover:text-[#c4b5fd] underline'; rm.onclick = function () { setQty(l.p.id, 0); };
+      ctl.appendChild(box); ctl.appendChild(rm);
+      info.appendChild(nm); info.appendChild(pr); info.appendChild(ctl);
+      var sub = document.createElement('p'); sub.className = 'font-semibold text-sm whitespace-nowrap'; sub.textContent = brl(l.p.price * l.q);
+      row.appendChild(th); row.appendChild(info); row.appendChild(sub);
+      els.list.appendChild(row);
+    });
+  }
+  function setQty(id, q) { if (q <= 0) delete cart[id]; else cart[id] = Math.min(20, q); saveCart(); }
+
+  /* ---------- Finalizar compra → backend → InfinitePay ---------- */
+  async function checkout() {
+    var ls = lines();
+    if (!ls.length) return;
+    setErr('');
+    els.pay.disabled = true;
+    els.pay.textContent = 'Gerando pagamento…';
+    try {
+      var res = await fetch(API_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          items: ls.map(function (l) {
+            return { quantity: l.q, price: Math.round(l.p.price * 100), description: l.p.name };
+          })
+        })
+      });
+      var data = await res.json().catch(function () { return {}; });
+      if (!res.ok || typeof data.url !== 'string' || data.url.indexOf('https://') !== 0) {
+        throw new Error(data.error || 'Não foi possível gerar o pagamento. Tente novamente.');
+      }
+      window.location.href = data.url;
+    } catch (e) {
+      setErr(e instanceof TypeError ? 'Sem conexão com o servidor de pagamento. Verifique sua internet e tente de novo.' : e.message);
+      els.pay.disabled = false;
+      els.pay.textContent = 'Finalizar compra';
+    }
+  }
+
+  /* ---------- Troca "Comprar pelo WhatsApp" por "Adicionar à sacola" ---------- */
+  function convertCards() {
+    var list = products();
+    document.querySelectorAll('#grid-lingerie article, #grid-sexshop article').forEach(function (card) {
+      var a = card.querySelector('a[href*="wa.me"]');
+      if (!a) return;
+      var h = card.querySelector('h4');
+      var p = h && list.filter(function (x) { return x.name === h.textContent && x.avail; })[0];
+      if (!p) return;
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = a.className;
+      b.textContent = 'Adicionar à sacola';
+      b.onclick = function () { cart[p.id] = Math.min(20, (cart[p.id] || 0) + 1); saveCart(); openCart(); };
+      a.replaceWith(b);
+    });
+  }
+
+  /* ---------- Retorno do pagamento (redirect_url) ---------- */
+  function handleReturn() {
+    var q = new URLSearchParams(location.search);
+    var nsu = q.get('order_nsu');
+    if (!nsu || !(q.get('receipt_url') || q.get('transaction_nsu') || q.get('slug'))) return;
+    cart = {}; try { localStorage.removeItem(KEY); } catch (e) {}
+    var m = document.createElement('div');
+    m.className = 'fixed inset-0 z-[80] bg-black/80 backdrop-blur-sm flex items-center justify-center p-5';
+    var card = document.createElement('div');
+    card.className = 'w-full max-w-md rounded-3xl bg-[#14101e] border border-[#7c3aed]/40 p-8 text-center text-white shadow-2xl';
+    var t = document.createElement('h2'); t.className = 'font-serif text-3xl'; t.textContent = 'Pedido recebido!';
+    var s = document.createElement('p'); s.className = 'mt-3 text-white/70'; s.textContent = 'Obrigada pela compra. Pedido ' + nsu.replace(/[^\w-]/g, '').slice(0, 40) + '. Em breve entraremos em contato pelo WhatsApp.';
+    card.appendChild(t); card.appendChild(s);
+    var r = q.get('receipt_url');
+    if (r && /^https:\/\//i.test(r)) {
+      var a = document.createElement('a'); a.href = r; a.target = '_blank'; a.rel = 'noopener';
+      a.className = 'mt-5 inline-block text-[#c4b5fd] underline'; a.textContent = 'Ver comprovante';
+      card.appendChild(a);
+    }
+    var ok = document.createElement('button'); ok.type = 'button';
+    ok.className = 'mt-6 w-full rounded-full bg-[#7c3aed] hover:bg-[#6d28d9] py-3 font-semibold';
+    ok.textContent = 'Continuar navegando'; ok.onclick = function () { m.remove(); };
+    card.appendChild(ok); m.appendChild(card); document.getElementById('site').appendChild(m);
+    history.replaceState(null, '', location.pathname + location.hash);
+  }
+
+  /* ---------- Inicialização (após o load, para não interferir no editor do painel) ---------- */
+  function init() {
+    cart = loadCart();
+    var site = document.getElementById('site');
+
+    var fab = document.createElement('button');
+    fab.type = 'button';
+    fab.setAttribute('aria-label', 'Abrir sacola');
+    fab.className = 'fixed bottom-5 left-5 sm:bottom-8 sm:left-8 z-50 w-16 h-16 rounded-full bg-[#7c3aed] hover:bg-[#6d28d9] text-white flex items-center justify-center shadow-2xl transition hover:scale-110';
+    fab.innerHTML = '<svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 7h12l1 13H5L6 7zm3 0a3 3 0 0 1 6 0"/></svg><span class="absolute -top-1 -right-1 min-w-[22px] h-[22px] px-1 rounded-full bg-white text-[#4c1d95] text-xs font-bold items-center justify-center" style="display:none">0</span>';
+    els.count = fab.querySelector('span');
+    fab.onclick = openCart;
+
+    els.ov = document.createElement('div');
+    els.ov.className = 'hidden fixed inset-0 z-[60] bg-black/70 backdrop-blur-sm';
+    els.ov.onclick = closeCart;
+
+    els.dr = document.createElement('aside');
+    els.dr.className = 'fixed top-0 right-0 z-[70] h-full w-full max-w-md bg-[#14101e] border-l border-white/10 shadow-2xl translate-x-full transition-transform duration-300 flex flex-col text-white';
+    els.dr.setAttribute('aria-label', 'Sacola de compras');
+    els.dr.setAttribute('aria-hidden', 'true');
+    els.dr.innerHTML =
+      '<div class="flex items-center justify-between px-6 h-20 border-b border-white/10"><h2 class="font-serif text-2xl">Sua sacola</h2>' +
+      '<button type="button" data-close class="p-2 text-white/70 hover:text-white" aria-label="Fechar sacola"><svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></svg></button></div>' +
+      '<div data-list class="flex-1 overflow-y-auto px-6"></div>' +
+      '<div class="border-t border-white/10 p-6 space-y-4"><div class="flex justify-between text-lg"><span class="text-white/70">Total</span><strong data-total class="text-[#c4b5fd]">R$ 0,00</strong></div>' +
+      '<p data-err class="hidden rounded-xl border border-[#7c3aed]/50 bg-[#2e1065]/60 px-4 py-3 text-sm text-[#ddd6fe]" role="alert"></p>' +
+      '<button type="button" data-pay class="w-full rounded-full bg-[#7c3aed] hover:bg-[#6d28d9] text-white font-semibold py-4 transition">Finalizar compra</button>' +
+      '<p class="text-xs text-white/45 text-center">Pagamento seguro por Pix ou cartão na InfinitePay.</p></div>';
+    els.list = els.dr.querySelector('[data-list]');
+    els.total = els.dr.querySelector('[data-total]');
+    els.err = els.dr.querySelector('[data-err]');
+    els.pay = els.dr.querySelector('[data-pay]');
+    els.dr.querySelector('[data-close]').onclick = closeCart;
+    els.pay.onclick = checkout;
+
+    site.appendChild(fab); site.appendChild(els.ov); site.appendChild(els.dr);
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeCart(); });
+
+    ['grid-lingerie', 'grid-sexshop'].forEach(function (id) {
+      new MutationObserver(convertCards).observe(document.getElementById(id), { childList: true });
+    });
+    convertCards();
+    handleReturn();
+    render();
+  }
+
+  if (document.readyState === 'complete') init(); else window.addEventListener('load', init);
+})();
+</script>
+
+</body>
+</html>
